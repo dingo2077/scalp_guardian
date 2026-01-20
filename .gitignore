@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+config.yaml
+.env
+env
+
+logs/*.log
+logs/*.pid
+logs/console.log
